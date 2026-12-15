@@ -1,0 +1,1074 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>江陵轻舟夫妻论坛_江陵夫妻交流社区_轻舟情感生活论坛</title>
+<meta name="description" content="江陵轻舟夫妻论坛是面向江陵家庭的夫妻交流社区，提供婚姻经营、情感沟通、亲子陪伴与生活互助分享，实名认证、内容审核，倡导尊重与温暖。">
+<meta name="keywords" content="江陵轻舟夫妻论坛,江陵夫妻交流社区,江陵婚姻情感,轻舟夫妻生活">
+<meta name="robots" content="index,follow">
+<meta name="author" content="江陵轻舟夫妻论坛">
+<meta property="og:title" content="江陵轻舟夫妻论坛_江陵夫妻交流社区_轻舟情感生活论坛">
+<meta property="og:description" content="面向江陵家庭的夫妻交流社区：婚姻经营、情感沟通、亲子陪伴与生活互助分享。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.jianglingqingzhou.example/">
+<style>
+:root{
+  --brand:#1f6f6a;
+  --brand-deep:#124a47;
+  --brand-soft:#e6f2f1;
+  --accent:#d98a3a;
+  --accent-soft:#fbf0e3;
+  --ink:#1e2a2b;
+  --ink-2:#41565a;
+  --ink-3:#6b7f82;
+  --line:#d7e3e2;
+  --bg:#f6faf9;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(18,74,71,.08);
+  --shadow-hover:0 14px 36px rgba(18,74,71,.16);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 13.6px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em;font-weight:700;letter-spacing:.01em;}
+h1{font-size:clamp(1.7rem,3.4vw,2.7rem);}
+h2{font-size:clamp(1.35rem,2.1vw,1.9rem);}
+h3{font-size:clamp(1.05rem,1.2vw,1.25rem);}
+p{margin:0 0 1em;}
+ul{margin:0 0 1em;padding-left:1.2em;}
+
+.wrap{width:min(1180px,94vw);margin:0 auto;}
+
+/* Top bar */
+.topbar{
+  background:var(--brand-deep);
+  color:#dff0ee;
+  font-size:.86rem;
+}
+.topbar .wrap{display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;justify-content:space-between;align-items:center;padding:.5rem 0;}
+.topbar a{color:#dff0ee;}
+.topbar a:hover{color:#fff;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-row{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:clamp(1.05rem,1.5vw,1.35rem);font-weight:800;color:var(--brand-deep);
+  letter-spacing:.02em;white-space:nowrap;
+}
+.logo:hover{text-decoration:none;color:var(--brand-deep);}
+.logo-mark{
+  width:2.2rem;height:2.2rem;flex:0 0 auto;border-radius:10px;
+  background:linear-gradient(140deg,var(--brand),#2f9d95);
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:800;
+  box-shadow:0 4px 12px rgba(31,111,106,.28);
+}
+.header-search{
+  margin-left:auto;display:flex;align-items:center;gap:.4rem;
+  background:var(--brand-soft);border-radius:999px;padding:.3rem .35rem .3rem .9rem;
+  border:1px solid transparent;
+}
+.header-search:focus-within{border-color:var(--brand);background:#fff;}
+.header-search input{
+  border:0;background:transparent;font:inherit;color:var(--ink);
+  width:clamp(7rem,16vw,13rem);padding:.3rem 0;
+}
+.header-search input:focus{outline:none;}
+.header-search button{
+  border:0;cursor:pointer;border-radius:999px;
+  background:var(--brand);color:#fff;padding:.4rem .95rem;font:inherit;font-size:.88rem;
+  transition:background .2s,transform .2s;
+}
+.header-search button:hover{background:var(--brand-deep);transform:translateY(-1px);}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;color:var(--brand-deep);
+  border-radius:10px;padding:.45rem .7rem;font:inherit;cursor:pointer;
+}
+nav.main-nav{margin-left:.4rem;}
+nav.main-nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;}
+nav.main-nav a{
+  display:block;padding:.5rem .8rem;border-radius:9px;font-size:.94rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none;}
+
+/* Hero */
+.hero{
+  position:relative;
+  background:linear-gradient(120deg,#124a47 0%,#1f6f6a 55%,#2f9d95 100%);
+  color:#eaf6f5;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -60% -10%;height:70%;
+  background:radial-gradient(ellipse at center,rgba(255,255,255,.16),transparent 65%);
+  pointer-events:none;
+}
+.hero .wrap{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);
+  align-items:center;padding:clamp(2.4rem,6vw,4.6rem) 0;
+  position:relative;z-index:2;
+}
+.hero h1{color:#fff;margin-bottom:.5em;}
+.hero .lead{font-size:clamp(1rem,1.2vw,1.1rem);color:#d5ecea;max-width:38em;}
+.hero-badges{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 1.6rem;list-style:none;padding:0;}
+.hero-badges li{
+  font-size:.85rem;padding:.3rem .8rem;border-radius:999px;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);color:#eaf6f5;
+}
+.btn-row{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;cursor:pointer;font:inherit;font-weight:600;
+  padding:.7rem 1.5rem;border-radius:999px;border:1px solid transparent;
+  transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(217,138,58,.34);}
+.btn-primary:hover{background:#c4782b;color:#fff;text-decoration:none;transform:translateY(-2px);}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6);}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;text-decoration:none;}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);
+  border-radius:18px;padding:1.2rem;backdrop-filter:blur(6px);
+}
+.hero-card figure{margin:0;}
+.hero-card img{border-radius:12px;aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-card figcaption{font-size:.84rem;color:#d5ecea;margin-top:.7rem;}
+
+/* Sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0;}
+.section-head{max-width:60em;margin-bottom:clamp(1.2rem,2.4vw,2rem);}
+.section-head .kicker{
+  display:inline-block;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--accent);font-weight:700;margin-bottom:.5rem;
+}
+.section-head h2{color:var(--brand-deep);}
+.section-head p{color:var(--ink-2);}
+
+.alt-bg{background:#fff;}
+
+/* Stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;list-style:none;padding:0;margin:0;}
+.stats li{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1rem;text-align:center;box-shadow:var(--shadow);
+}
+.stats strong{display:block;font-size:clamp(1.3rem,2.2vw,1.8rem);color:var(--brand);}
+.stats span{font-size:.86rem;color:var(--ink-3);}
+
+/* Cards grid */
+.grid{display:grid;gap:1.2rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#b8d8d5;text-decoration:none;}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;background:var(--brand-soft);}
+.card-body{padding:1.05rem 1.1rem 1.2rem;flex:1;display:flex;flex-direction:column;}
+.card-body h3{margin-bottom:.4em;color:var(--brand-deep);}
+.card-body p{font-size:.94rem;color:var(--ink-2);margin-bottom:.8em;}
+.meta{font-size:.82rem;color:var(--ink-3);display:flex;gap:.6rem;flex-wrap:wrap;margin-top:auto;}
+.tag{
+  display:inline-block;font-size:.76rem;padding:.12rem .6rem;border-radius:999px;
+  background:var(--accent-soft);color:#96591d;border:1px solid #f0dcbc;margin-right:.35rem;
+}
+
+/* Filter bar */
+.filterbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.2rem;}
+.chip{
+  cursor:pointer;font:inherit;font-size:.9rem;padding:.4rem 1rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  transition:background .2s,color .2s,border-color .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600;}
+.filter-input{
+  margin-left:auto;font:inherit;padding:.5rem .9rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;color:var(--ink);min-width:12rem;
+}
+.filter-empty{display:none;color:var(--ink-3);font-size:.94rem;padding:1rem 0;}
+
+/* Topic list */
+.topic-list{display:grid;gap:.9rem;}
+.topic{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem 1.15rem;display:grid;grid-template-columns:1fr auto;gap:.8rem 1.2rem;align-items:center;
+  transition:box-shadow .25s,border-color .25s;
+}
+.topic:hover{box-shadow:var(--shadow);border-color:#b8d8d5;}
+.topic h3{margin:0 0 .3em;font-size:1.02rem;color:var(--brand-deep);}
+.topic p{margin:0;font-size:.9rem;color:var(--ink-2);}
+.topic .meta{margin-top:.55rem;}
+.topic-actions{display:flex;gap:.5rem;align-items:center;}
+.act{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);cursor:pointer;
+  font:inherit;font-size:.84rem;padding:.3rem .7rem;border-radius:999px;
+  transition:background .2s,color .2s,border-color .2s,transform .2s;
+  white-space:nowrap;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-deep);transform:translateY(-1px);}
+.act[aria-pressed="true"].like{background:#fdeaea;border-color:#f0b7b7;color:#b23c3c;}
+.act[aria-pressed="true"].save{background:var(--accent-soft);border-color:#e8c59a;color:#96591d;}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem;}
+.faq details{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:0 1.1rem;transition:box-shadow .25s;
+}
+.faq details[open]{box-shadow:var(--shadow);border-color:#b8d8d5;}
+.faq summary{
+  cursor:pointer;list-style:none;padding:.9rem 0;font-weight:600;color:var(--brand-deep);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{content:"＋";color:var(--accent);font-weight:700;font-size:1.1rem;transition:transform .2s;}
+.faq details[open] summary::after{content:"－";transform:rotate(180deg);}
+.faq .answer{padding:0 0 1rem;color:var(--ink-2);font-size:.95rem;}
+
+/* About / columns */
+.two-col{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.2rem,3vw,2.4rem);align-items:center;}
+.quote{
+  background:var(--brand-soft);border-left:4px solid var(--brand);
+  border-radius:0 var(--radius) var(--radius) 0;padding:1.1rem 1.3rem;color:var(--brand-deep);
+  font-size:.96rem;
+}
+.check-list{list-style:none;padding:0;margin:0;display:grid;gap:.6rem;}
+.check-list li{padding-left:1.7rem;position:relative;color:var(--ink-2);font-size:.96rem;}
+.check-list li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--brand);font-weight:800;
+}
+
+/* Comments */
+.comment-box{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;}
+.comment-item{border-bottom:1px dashed var(--line);padding:.85rem 0;}
+.comment-item:last-child{border-bottom:0;}
+.comment-item strong{color:var(--brand-deep);}
+.comment-item span{font-size:.82rem;color:var(--ink-3);margin-left:.5rem;}
+.comment-item p{margin:.35rem 0 0;font-size:.93rem;color:var(--ink-2);}
+.hidden-comment{display:none;}
+
+/* Newsletter / CTA */
+.cta-band{
+  background:linear-gradient(120deg,#124a47,#2f9d95);color:#eaf6f5;border-radius:20px;
+  padding:clamp(1.6rem,4vw,2.8rem);display:grid;grid-template-columns:1.2fr .8fr;gap:1.5rem;align-items:center;
+}
+.cta-band h2{color:#fff;margin-bottom:.4em;}
+.cta-band p{color:#d5ecea;margin-bottom:0;}
+.cta-form{display:flex;flex-wrap:wrap;gap:.6rem;}
+.cta-form input{
+  flex:1 1 12rem;font:inherit;padding:.7rem 1rem;border-radius:999px;border:1px solid rgba(255,255,255,.5);
+  background:rgba(255,255,255,.14);color:#fff;
+}
+.cta-form input::placeholder{color:#c9e4e2;}
+.cta-form input:focus{outline:3px solid var(--accent);outline-offset:1px;}
+.cta-msg{font-size:.88rem;margin-top:.6rem;color:#ffe6c9;min-height:1.2em;}
+
+/* Footer */
+footer.site-footer{background:#0f3d3a;color:#c9e0de;padding:clamp(2rem,4vw,3rem) 0 1.4rem;margin-top:clamp(1.2rem,3vw,2rem);}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+footer.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem;}
+footer.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;font-size:.9rem;}
+footer.site-footer a{color:#c9e0de;}
+footer.site-footer a:hover{color:#fff;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.16);margin-top:1.8rem;padding-top:1rem;
+  font-size:.84rem;color:#9fc2bf;display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;justify-content:space-between;
+}
+
+/* Floating */
+.float-btn{
+  position:fixed;right:1rem;bottom:1.2rem;z-index:70;display:grid;gap:.5rem;
+}
+.float-btn button{
+  width:2.9rem;height:2.9rem;border-radius:50%;border:1px solid var(--line);background:#fff;
+  color:var(--brand-deep);font-size:1rem;cursor:pointer;box-shadow:var(--shadow);
+  transition:transform .2s,background .2s,color .2s;
+}
+.float-btn button:hover{background:var(--brand);color:#fff;transform:translateY(-2px);}
+.back-top{opacity:0;pointer-events:none;transition:opacity .3s;}
+.back-top.show{opacity:1;pointer-events:auto;}
+
+/* Toast & Modal */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,1.2rem);
+  background:#0f3d3a;color:#fff;padding:.65rem 1.2rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90;box-shadow:var(--shadow-hover);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(15,61,58,.55);display:none;place-items:center;
+  z-index:100;padding:1rem;
+}
+.modal-mask.show{display:grid;}
+.modal{
+  background:#fff;border-radius:16px;padding:1.4rem;max-width:30rem;width:100%;box-shadow:var(--shadow-hover);
+}
+.modal h3{color:var(--brand-deep);}
+.modal p{font-size:.94rem;color:var(--ink-2);}
+.modal-close{
+  margin-top:.6rem;border:0;background:var(--brand);color:#fff;font:inherit;font-weight:600;
+  padding:.55rem 1.3rem;border-radius:999px;cursor:pointer;
+}
+.modal-close:hover{background:var(--brand-deep);}
+
+.skip-link{
+  position:absolute;left:-999px;top:0;background:var(--accent);color:#fff;padding:.6rem 1rem;z-index:200;
+}
+.skip-link:focus{left:.5rem;top:.5rem;}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero .wrap{grid-template-columns:1fr;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .two-col{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:repeat(2,1fr);}
+  .cta-band{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;margin-left:auto;}
+  nav.main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    padding:.6rem 4vw .9rem;
+  }
+  nav.main-nav.open{display:block;}
+  nav.main-nav ul{flex-direction:column;gap:.1rem;}
+  nav.main-nav a{padding:.7rem .8rem;border-radius:8px;}
+  nav.main-nav a:hover{background:var(--brand-soft);}
+  .header-search{margin-left:0;order:3;width:100%;}
+  .header-search input{width:100%;}
+  .header-row{flex-wrap:wrap;position:relative;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .topic{grid-template-columns:1fr;}
+  .topic-actions{justify-content:flex-start;}
+  .filter-input{margin-left:0;width:100%;}
+  .footer-grid{grid-template-columns:1fr;}
+  .stats{grid-template-columns:1fr 1fr;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.jianglingqingzhou.example/#website",
+      "name":"江陵轻舟夫妻论坛",
+      "alternateName":"江陵夫妻交流社区",
+      "url":"https://www.jianglingqingzhou.example/",
+      "description":"面向江陵家庭的夫妻交流社区，提供婚姻经营、情感沟通、亲子陪伴与生活互助分享。",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://www.jianglingqingzhou.example/?s={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://www.jianglingqingzhou.example/#org",
+      "name":"江陵轻舟夫妻论坛",
+      "url":"https://www.jianglingqingzhou.example/",
+      "slogan":"同舟共济，把日子过成答案",
+      "areaServed":"湖北江陵",
+      "foundingDate":"2019",
+      "contactPoint":{
+        "@type":"ContactPoint",
+        "contactType":"社区服务",
+        "email":"hello@jianglingqingzhou.example",
+        "availableLanguage":["zh-CN"]
+      }
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>江陵轻舟夫妻论坛 · 本地夫妻互助社区</span>
+    <span>
+      <a href="#topics">今日热帖</a> ｜ <a href="#faq">新手指引</a> ｜ <a href="#join">申请入驻</a>
+    </span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="logo" href="#top" aria-label="江陵轻舟夫妻论坛首页">
+      <span class="logo-mark" aria-hidden="true">轻舟</span>
+      <span>江陵轻舟夫妻论坛</span>
+    </a>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">社区缘起</a></li>
+        <li><a href="#topics">热门话题</a></li>
+        <li><a href="#columns">分区导航</a></li>
+        <li><a href="#stories">夫妻故事</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+    <form class="header-search" role="search" id="topSearchForm" onsubmit="return false;">
+      <label for="topSearch" class="visually-hidden" style="position:absolute;left:-999px;">站内搜索</label>
+      <input id="topSearch" type="search" placeholder="搜索话题：沟通、育儿、财务…" autocomplete="off">
+      <button type="submit">搜索</button>
+    </form>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div>
+        <h1>江陵轻舟夫妻论坛：让每一对同舟人，都有话可聊</h1>
+        <p class="lead">江陵轻舟夫妻论坛是扎根江陵本地的夫妻交流社区。我们把“婚姻”从一句祝福，拆解成可以练习的沟通句式、可以复盘的相处节奏，以及一群愿意在夜里回复你的同路人。轻舟不载重负，只渡真心。</p>
+        <ul class="hero-badges">
+          <li>江陵夫妻交流社区</li>
+          <li>实名认证 · 内容审核</li>
+          <li>婚姻经营 · 情感沟通</li>
+          <li>公益免费参与</li>
+        </ul>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#join">加入轻舟</a>
+          <a class="btn btn-ghost" href="#topics">先看看讨论</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1516589178581-6cd0c1d8bb8b?auto=format&fit=crop&w=900&q=70"
+               alt="江陵轻舟夫妻论坛的夫妻会员在江边一起散步交流" width="900" height="675" loading="eager">
+          <figcaption>江边散步是轻舟论坛最受欢迎的线下场景之一，许多夫妻在散步中完成一次平静的对话。（图片为社区活动示意）</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="stats" aria-labelledby="statsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">社区概览</span>
+        <h2 id="statsTitle">江陵轻舟夫妻论坛的日常规模</h2>
+        <p>论坛按“本地 + 半实名 + 慢讨论”的方式运营，不追求刷屏，只希望每条帖子都能被认真回应。</p>
+      </div>
+      <ul class="stats">
+        <li><strong>1,860+</strong><span>江陵在册夫妻会员</span></li>
+        <li><strong>12,400+</strong><span>累计真诚回帖</span></li>
+        <li><strong>46</strong><span>场线下共读与茶话会</span></li>
+        <li><strong>96%</strong><span>会员认为沟通更顺畅</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="about" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">社区缘起</span>
+        <h2>为什么叫“轻舟”？一个关于夫妻关系的社区解法</h2>
+        <p>江陵轻舟夫妻论坛成立于 2019 年，最初只是江陵本地 30 对夫妻的周末读书会。取名“轻舟”，因为我们相信：婚姻不是负重竞速，而是一艘需要两人轮流划桨的小船。</p>
+      </div>
+      <div class="two-col">
+        <div>
+          <h3>我们不提供标准答案，只提供可复用的经验</h3>
+          <p>在江陵轻舟夫妻论坛，讨论从不以“你想多了”开头。社区把常见困境归纳成四个高频场景：沟通破冰、财务共识、亲子分工、两边家庭的分寸。每个场景都有对应的帖子标签，新会员可以按标签浏览，快速找到与自己处境的共鸣。</p>
+          <p>与泛情感平台不同，这里更强调“可落地”：一句可以今晚就试的提问、一次两人一起完成的复盘、一个能让争吵降温的暂停约定。我们把抽象的爱，翻译成具体可做的动作。</p>
+          <h3>半实名，是对真诚的最小保护</h3>
+          <p>所有发帖会员需完成手机号与江陵常用联系方式的绑定，可选择匿名昵称发帖。审核团队由 8 位热心会员轮值，对人身攻击、地域歧视、诱导消费的内容零容忍。正因为边界清晰，江陵夫妻交流社区才留得住那些愿意把心事写下来的人。</p>
+        </div>
+        <div>
+          <ul class="check-list">
+            <li>每帖必有真人回复，48 小时内不冷场</li>
+            <li>四个高频场景标签，找同类不费劲</li>
+            <li>匿名发帖可选，隐私保护优先</li>
+            <li>每月一次线下茶话会，线上见面对见面</li>
+            <li>零广告位、零付费置顶，社区不提成</li>
+            <li>争议话题设冷静期，先共情再表达</li>
+          </ul>
+          <div class="quote" style="margin-top:1.2rem;">
+            “我来江陵轻舟夫妻论坛最大的收获，是知道我们的争吵并不特殊。知道别人也走过乱流，船就稳了一些。”——会员 @小舟慢划（江陵郝穴）
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="topics" aria-labelledby="topicsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">今日热帖</span>
+        <h2 id="topicsTitle">江陵轻舟夫妻论坛热门话题</h2>
+        <p>按标签筛选，或直接输入关键词过滤。点赞与收藏会在本地即时记录，方便你回头再看。</p>
+      </div>
+      <div class="filterbar" role="group" aria-label="话题筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="沟通" aria-pressed="false">沟通</button>
+        <button class="chip" data-filter="财务" aria-pressed="false">财务</button>
+        <button class="chip" data-filter="亲子" aria-pressed="false">亲子</button>
+        <button class="chip" data-filter="长辈" aria-pressed="false">长辈</button>
+        <input class="filter-input" id="topicSearch" type="search" placeholder="输入关键词过滤话题" aria-label="过滤话题">
+      </div>
+      <p class="filter-empty" id="filterEmpty">没有匹配的话题，换个关键词再试试。</p>
+      <div class="topic-list" id="topicList">
+
+        <article class="topic" data-tags="沟通">
+          <div>
+            <h3>吵架后谁先开口？我们用“三小时暂停法”缓了下来</h3>
+            <p>试过冷战三天也试过立刻和解，最后发现最有效的是约定一个暂停时间：先各自散步，三小时后再用“我感到——我需要”的句式重开话题。执行三个月，江陵轻舟夫妻论坛里不少同城夫妻也照做了。</p>
+            <div class="meta"><span class="tag">沟通</span><span>@夜航船</span><span>3 小时前</span><span>回复 87</span></div>
+          </div>
+          <div class="topic-actions">
+            <button class="act like" aria-pressed="false" data-like="126">赞 126</button>
+            <button class="act save" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="topic" data-tags="财务">
+          <div>
+            <h3>双职工家庭的账怎么分？三账户方案聊透了</h3>
+            <p>共同账户承担房贷、育儿与家庭储备，各自账户保留个人花销额度。关键是额度要商量着定，而不是谁工资高谁说了算。帖子附了我们用 Excel 做的年度预算表，江陵本地会员可直接领取。</p>
+            <div class="meta"><span class="tag">财务</span><span>@算盘先生</span><span>昨天</span><span>回复 61</span></div>
+          </div>
+          <div class="topic-actions">
+            <button class="act like" aria-pressed="false" data-like="98">赞 98</button>
+            <button class="act save" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="topic" data-tags="亲子">
+          <div>
+            <h3>孩子上小学后，我们的相处时间反而变少了</h3>
+            <p>晚上陪写作业到十点，周末全被兴趣班占满。江陵夫妻交流社区里十多位家长分享了“交接班”办法：一人负责作业时段，另一人负责次日早餐与送学，让每个人的喘息区间被看见。</p>
+            <div class="meta"><span class="tag">亲子</span><span>@橘子妈妈</span><span>2 天前</span><span>回复 143</span></div>
+          </div>
+          <div class="topic-actions">
+            <button class="act like" aria-pressed="false" data-like="204">赞 204</button>
+            <button class="act save" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="topic" data-tags="长辈">
+          <div>
+            <h3>过年回谁家，能不能提前三个月谈？</h3>
+            <p>每年临门一脚才讨论，必然伤感情。提议把“回谁家”提前写进年度日历，用轮换制加弹性年假补足。帖子底下不少江陵夫妻晒出了自家排班表，评论区氛围出乎意料地平和。</p>
+            <div class="meta"><span class="tag">长辈</span><span>@两江之间</span><span>3 天前</span><span>回复 76</span></div>
+          </div>
+          <div class="topic-actions">
+            <button class="act like" aria-pressed="false" data-like="112">赞 112</button>
+            <button class="act save" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="topic" data-tags="沟通 亲子">
+          <div>
+            <h3>把“你从来不听我说话”改成一句具体请求</h3>
+            <p>指责句往往只换来防卫。我们改写成：“今晚八点，你能放下手机听我说十分钟吗？”同样的诉求，不同的结果。轻舟论坛的沟通练习帖，欢迎你来贴自己的改写版本。</p>
+            <div class="meta"><span class="tag">沟通</span><span class="tag">亲子</span><span>@慢半拍</span><span>4 天前</span><span>回复 52</span></div>
+          </div>
+          <div class="topic-actions">
+            <button class="act like" aria-pressed="false" data-like="77">赞 77</button>
+            <button class="act save" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="topic" data-tags="财务 沟通">
+          <div>
+            <h3>一方想换工作，家庭现金流怎么一起扛</h3>
+            <p>换工作不只是个人决定，而是一次家庭风险重估。帖子列出三步：先算六个月的刚性支出底线，再列双方可接受的最坏情况，最后约定复盘时间点。江陵本地不少夫妻照此谈成了共识。</p>
+            <div class="meta"><span class="tag">财务</span><span class="tag">沟通</span><span>@稳舵手</span><span>5 天前</span><span>回复 69</span></div>
+          </div>
+          <div class="topic-actions">
+            <button class="act like" aria-pressed="false" data-like="88">赞 88</button>
+            <button class="act save" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="columns" class="alt-bg" aria-labelledby="columnsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">分区导航</span>
+        <h2 id="columnsTitle">四个常设分区，覆盖江陵夫妻的日常难题</h2>
+        <p>每个分区都由固定的轮值版主维护，帖子会定期整理成精华合集，方便新会员按需阅读。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=700&q=70"
+               alt="江陵轻舟夫妻论坛沟通分区中夫妻面对面交谈的场景" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <h3>沟通破冰区</h3>
+            <p>从一次不被理解的沉默，到一句能对上频率的回应。这里有句式模板、复盘清单，以及大量“我们试过了”的真实反馈。</p>
+            <div class="meta"><span>帖子 1,240</span><span>今日更新 9</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=700&q=70"
+               alt="夫妻共同查看家庭财务账本与预算表" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <h3>家庭财务区</h3>
+            <p>预算、储蓄、投资与消费观碰撞。我们只讨论方法与共识，不推荐任何具体产品，也不允许任何形式的带货。</p>
+            <div class="meta"><span>帖子 860</span><span>今日更新 5</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1596495578065-6e0763fa1178?auto=format&fit=crop&w=700&q=70"
+               alt="家长在江陵轻舟夫妻论坛亲子分区陪伴孩子阅读" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <h3>亲子协作区</h3>
+            <p>分工、作息、教育分歧。孩子不是考场，夫妻也不必是完美搭档，先让彼此知道“你今晚可以休息”就够了。</p>
+            <div class="meta"><span>帖子 1,015</span><span>今日更新 11</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=700&q=70"
+               alt="江陵轻舟夫妻论坛长辈关系统筹分区家庭聚会场景" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <h3>长辈与分寸区</h3>
+            <p>回谁家、怎么住、边界怎么谈。我们把“不伤人”与“不委屈”放在同一张桌子上，慢慢找到两家都能接受的方案。</p>
+            <div class="meta"><span>帖子 730</span><span>今日更新 6</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1491438590914-bc09fcaaf77a?auto=format&fit=crop&w=700&q=70"
+               alt="江陵夫妻交流社区会员在线下茶话会围坐交流" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <h3>线下活动区</h3>
+            <p>江边散步、共读会、手作茶话会。每场限 12 对，宁少勿乱。活动通知与报名方式只在本区发布。</p>
+            <div class="meta"><span>活动 46</span><span>本月 3 场</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1543269664-56d93c1b41a6?auto=format&fit=crop&w=700&q=70"
+               alt="新会员学习江陵轻舟夫妻论坛社区公约与版规" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <h3>新手指引区</h3>
+            <p>社区公约、发帖格式、隐私设置、举报流程。第一次来江陵轻舟夫妻论坛，先看这里，再动笔更安心。</p>
+            <div class="meta"><span>指引 18</span><span>每周更新</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="stories" aria-labelledby="storiesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">会员故事</span>
+        <h2 id="storiesTitle">他们在江陵轻舟夫妻论坛，把日子过松了一点</h2>
+        <p>以下故事由会员授权整理，细节做了隐私处理，只保留对同城夫妻有参考意义的部分。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=800&q=70"
+               alt="会员夫妻在江陵轻舟夫妻论坛线下共读会上并肩阅读" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">婚龄 7 年</span>
+            <h3>从“各说各话”到每周一次十分钟</h3>
+            <p>陈先生与李女士在江陵郝穴经营一家小门店。忙起来时两人一天说不上十句话。2025 年春天，他们开始执行论坛里学到的“十分钟对谈”：不谈工作、不谈钱，只说这一周最想被对方知道的一件小事。七周之后，他们第一次意识到，问题不是不爱，而是没有留出说话的位置。</p>
+            <div class="meta"><span>@江畔小铺</span><span>已参与 32 场活动</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=800&q=70"
+               alt="江陵夫妻交流社区会员夫妻在江边记录家庭年度计划" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">婚龄 3 年</span>
+            <h3>财务透明之后，争吵少了一半</h3>
+            <p>刚结婚时两人各管各的卡，谁也不清楚家庭总账。在财务分区看了一个月精华帖后，他们建立了共同账户与年度预算，把每一笔大额支出提前一个月商量。周先生说，账上透明之后，很多争执其实一开始就没有发生的机会。</p>
+            <div class="meta"><span>@阿星的账本</span><span>精华帖作者</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=800&q=70"
+               alt="一对夫妻在江陵轻舟夫妻论坛的亲子话题下与孩子共同做饭" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">有娃家庭</span>
+            <h3>把分工写下来，才看见彼此的辛苦</h3>
+            <p>两个人都觉得自己付出更多。论坛里一位版主建议他们把一周家务与育儿事项逐条列出，再各自认领。结果清单贴到冰箱后，两人都愣了：原来对方做了这么多没被说出口的事。此后他们把清单每月更新一次。</p>
+            <div class="meta"><span>@小满一家</span><span>亲子分区常驻</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1516575334481-f85287c2c82d?auto=format&fit=crop&w=800&q=70"
+               alt="江陵轻舟夫妻论坛会员在家庭聚会中与长辈平和交谈" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">两地家庭</span>
+            <h3>提前三个月商量，过年也能不拧巴</h3>
+            <p>王女士的父母与公婆分处两县，过去每到腊月就开始紧张。今年他们照着论坛的方法做了轮换表，并给双方父母都留了一次单独的陪伴时间。她说，明确安排本身就是一种尊重，比临时妥协更有说服力。</p>
+            <div class="meta"><span>@南北两家</span><span>长辈分区发起人</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="discuss" aria-labelledby="discussTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">社区共建</span>
+        <h2 id="discussTitle">论坛公约、评选与本地活动</h2>
+        <p>一个社区能走多远，取决于它愿意守住什么。江陵轻舟夫妻论坛用三条底线和一套轻量机制，把讨论留在建设性的轨道上。</p>
+      </div>
+      <div class="two-col">
+        <div>
+          <h3>三条社区底线</h3>
+          <p>第一条，不攻击人格，只讨论行为；第二条，不泄露他人隐私，包括伴侣、孩子与长辈的具体信息；第三条，不诱导消费，不发布任何形式的付费推广。违反者先进入冷静期，情节严重者暂停资格。</p>
+          <h3>轻舟年度评选</h3>
+          <p>每年 12 月，论坛会评选“年度暖帖”与“最佳同行者”各十篇，标准不是阅读量，而是“是否真正帮到了另一位会员”。入选帖子会被整理进免费电子合集，供江陵夫妻交流社区全体会员下载。</p>
+          <h3>本地活动节奏</h3>
+          <p>线下活动固定在每月第二与第四个周六，上午共读，下午茶话。每场不超过 12 对夫妻，报名采用轮换抽签，优先照顾长期活跃会员。江陵本地会员参与免费，场地由社区公益伙伴支持。</p>
+        </div>
+        <div>
+          <div class="comment-box">
+            <h3>最新留言</h3>
+            <div class="comment-item">
+              <strong>@江南小满</strong><span>3 天前</span>
+              <p>跟着“十分钟对谈”做了两周，最大的变化是他开始会问我今天累不累。谢谢江陵轻舟夫妻论坛的分享。</p>
+            </div>
+            <div class="comment-item hidden-comment">
+              <strong>@老船工</strong><span>4 天前</span>
+              <p>财务分区那篇三账户帖子，我和爱人照着建了表，第一次把预算摊开谈完了，没有吵。</p>
+            </div>
+            <div class="comment-item hidden-comment">
+              <strong>@橘子妈妈</strong><span>5 天前</span>
+              <p>亲子分区真的救了我。原来“我今晚需要休息”是可以直接说出口的。</p>
+            </div>
+            <button class="act" id="moreComments" data-more="1" aria-expanded="false">展开更多留言</button>
+          </div>
+          <div class="quote" style="margin-top:1.2rem;">
+            社区不解决问题，但能让问题被温柔地看见。被看见之后，大多数夫妻都能自己找到下一步。
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt-bg" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">常见问答</span>
+        <h2 id="faqTitle">江陵轻舟夫妻论坛新手指引</h2>
+        <p>第一次来？这些问题通常能帮你省下半小时摸索时间。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>如何申请成为江陵轻舟夫妻论坛的会员？</summary>
+          <div class="answer">填写本地联系方式与基本信息，完成手机验证后进入人工初审，审核周期通常为一到两个工作日。初审通过后可按提示补充匿名昵称与兴趣标签，即可开始发帖与回帖。</div>
+        </details>
+        <details>
+          <summary>可以匿名发帖吗？隐私如何保护？</summary>
+          <div class="answer">可以。会员可在发帖时勾选匿名展示，系统仅向审核团队保留必要核验信息。论坛不会公开手机号、住址与工作单位，也禁止其他会员在站内反复追问身份细节。</div>
+        </details>
+        <details>
+          <summary>发帖需要付费或购买会员吗？</summary>
+          <div class="answer">不需要。江陵轻舟夫妻论坛的全部讨论区、精华合集与线下活动均免费，也没有付费置顶与付费推广。社区运营依靠少量公益支持与会员自愿承担的场地费用，账目每季度公示。</div>
+        </details>
+        <details>
+          <summary>帖子里出现不合适的内容怎么办？</summary>
+          <div class="answer">在帖子右下方点击举报，填写简要说明即可。值班版主会在 24 小时内查看并反馈处理结果。涉及人身攻击、诱导消费或泄露隐私的帖子会优先进入复核流程。</div>
+        </details>
+        <details>
+          <summary>线下活动只在江陵市区吗？</summary>
+          <div class="answer">目前集中在江陵城区及周边乡镇，采用每月轮换场地的方式。若你有合适的公益场地或愿意牵头小型共读，可在活动区提交申请，论坛会协助组织并匹配合适的会员。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="joinTitle">加入江陵轻舟夫妻论坛</h2>
+          <p>留下常用联系方式，我们会在审核通过后发送入会指引与社区公约。轻舟不大，但愿为你留一个安静的位置。</p>
+        </div>
+        <div>
+          <form class="cta-form" id="joinForm" novalidate>
+            <label for="joinContact" style="position:absolute;left:-999px;">联系方式</label>
+            <input id="joinContact" name="contact" type="text" placeholder="微信号或手机号">
+            <button class="btn btn-primary" type="submit">提交申请</button>
+          </form>
+          <p class="cta-msg" id="joinMsg" role="status"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" aria-label="页脚">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>江陵轻舟夫妻论坛</h3>
+        <p style="font-size:.9rem;color:#c9e0de;">扎根江陵的夫妻交流社区。以沟通、财务、亲子与长辈关系四个常设分区，陪伴同城家庭把日子过得更稳当。</p>
+        <p style="font-size:.86rem;color:#9fc2bf;">更新日期：2026 年 12 月 3 日</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">社区缘起</a></li>
+          <li><a href="#topics">热门话题</a></li>
+          <li><a href="#columns">分区导航</a></li>
+          <li><a href="#stories">会员故事</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>社区指引</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#discuss">社区公约</a></li>
+          <li><a href="#join">申请入驻</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>邮箱：hello@jianglingqingzhou.example</li>
+          <li>值班时间：每日 9:00—21:00</li>
+          <li>线下场地：江陵城区公益共读点</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 江陵轻舟夫妻论坛 · 江陵夫妻交流社区 · 京ICP备0000000号</span>
+      <span>内容仅供交流参考，不构成专业咨询意见</span>
+    </div>
+  </div>
+</footer>
+
+<div class="float-btn">
+  <button id="shareBtn" title="复制页面链接" aria-label="复制页面链接">🔗</button>
+  <button id="backTop" class="back-top" title="回到顶部" aria-label="回到顶部">↑</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalBody"></p>
+    <button class="modal-close" id="modalClose" type="button">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 话题筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var topics = Array.prototype.slice.call(document.querySelectorAll('#topicList .topic'));
+  var searchInput = document.getElementById('topicSearch');
+  var emptyTip = document.getElementById('filterEmpty');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    topics.forEach(function(item){
+      var tags = item.getAttribute('data-tags') || '';
+      var text = item.textContent.toLowerCase();
+      var matchTag = (currentFilter === 'all') || tags.indexOf(currentFilter) !== -1;
+      var matchKw = kw === '' || text.indexOf(kw) !== -1;
+      var show = matchTag && matchKw;
+      item.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 顶部搜索联动 */
+  var topForm = document.getElementById('topSearchForm');
+  var topSearch = document.getElementById('topSearch');
+  topForm.addEventListener('submit', function(){
+    var v = (topSearch.value || '').trim();
+    if(!v){ showToast('请输入要搜索的关键词'); return; }
+    searchInput.value = v;
+    chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+    var allChip = chips.filter(function(c){ return c.getAttribute('data-filter') === 'all'; })[0];
+    if(allChip) allChip.setAttribute('aria-pressed','true');
+    currentFilter = 'all';
+    applyFilter();
+    document.getElementById('topics').scrollIntoView({behavior:'smooth'});
+    showToast('已为你筛选：' + v);
+  });
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-like'),10) || 0;
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        btn.textContent = '赞 ' + base;
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        btn.textContent = '赞 ' + (base + 1);
+        showToast('感谢你的认可，已点赞');
+      }
+    });
+  });
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        btn.textContent = '收藏';
+        showToast('已取消收藏');
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        btn.textContent = '已收藏';
+        showToast('已加入你的收藏夹');
+      }
+    });
+  });
+
+  /* 评论展开 */
+  var moreBtn = document.getElementById('moreComments');
+  moreBtn.addEventListener('click', function(){
+    var hidden = document.querySelectorAll('.hidden-comment');
+    var isMore = moreBtn.getAttribute('data-more') === '1';
+    hidden.forEach(function(item){
+      item.classList.toggle('hidden-comment', false);
+      if(!isMore) item.classList.add('hidden-comment');
+    });
+    moreBtn.setAttribute('data-more', isMore ? '0' : '1');
+    moreBtn.setAttribute('aria-expanded', isMore ? 'true' : 'false');
+    moreBtn.textContent = isMore ? '收起留言' : '展开更多留言';
+  });
+
+  /* 复制链接 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制，欢迎分享给同城的朋友'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){
+        fallbackCopy(url); done();
+      });
+    } else {
+      fallbackCopy(url); done();
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text; ta.style.position = 'fixed'; ta.style.left = '-9999px';
+    document.body.appendChild(ta); ta.select();
+    try{ document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(ta);
+  }
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 400){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 弹窗 */
+  var mask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  function openModal(title, body){
+    modalTitle.textContent = title;
+    modalBody.textContent = body;
+    mask.classList.add('show');
+  }
+  document.getElementById('modalClose').addEventListener('click', function(){
+    mask.classList.remove('show');
+  });
+  mask.addEventListener('click', function(e){
+    if(e.target === mask) mask.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') mask.classList.remove('show');
+  });
+
+  /* 入驻表单 */
+  var joinForm = document.getElementById('joinForm');
+  var joinMsg = document.getElementById('joinMsg');
+  joinForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var input = document.getElementById('joinContact');
+    var val = (input.value || '').trim();
+    if(val.length < 4){
+      joinMsg.textContent = '请填写有效的联系方式（不少于 4 位）。';
+      input.focus();
+      return;
+    }
+    joinMsg.textContent = '申请已提交，审核结果将在两个工作日内通过你留下的方式通知。';
+    openModal('申请已收到','感谢你对江陵轻舟夫妻论坛的信任。我们会在两个工作日内完成初审，并通过你留下的联系方式发送入会指引与社区公约。');
+    input.value = '';
+  });
+})();
+</script>
+</body>
+</html>
